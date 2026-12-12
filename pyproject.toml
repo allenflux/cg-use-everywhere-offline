@@ -1,0 +1,15 @@
+[project]
+name = "cg-use-everywhere-offline"
+description = "Offline-ready, memory-guarded repackaging of cg-use-everywhere with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "7.8.1"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/cg-use-everywhere-offline"
+Upstream = "https://github.com/chrisgoringe/cg-use-everywhere"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "cg-use-everywhere (Offline)"
+Icon = ""
