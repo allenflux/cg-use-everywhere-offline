@@ -1,4 +1,4 @@
-# cg-use-everywhere · 接线图册
+# Use Everywhere · 接线图册
 
 [返回节点索引](../README.md#catalog)
 
@@ -18,15 +18,7 @@
 
 工作流标识 `Anything Everywhere`　·　菜单 `everywhere`
 
-```mermaid
-flowchart LR
-    N["Anything Everywhere"]
-    B["anything · *"] -->|可选| N
-    N --> Z["无数据输出端口"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Anything Everywhere · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -38,15 +30,7 @@ flowchart LR
 
 工作流标识 `Combo Clone`　·　菜单 `everywhere`
 
-```mermaid
-flowchart LR
-    N["Combo Clone"]
-    A["combo · COMBO"] -->|必填| N
-    N -->|输出| Z["comboout · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Combo Clone · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -59,15 +43,7 @@ flowchart LR
 
 工作流标识 `Prompts Everywhere`　·　菜单 `everywhere/deprecated`
 
-```mermaid
-flowchart LR
-    N["Anything Everywhere Prompts"]
-    B["positive · *<br/>negative · *"] -->|可选| N
-    N --> Z["无数据输出端口"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Anything Everywhere Prompts · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -80,15 +56,7 @@ flowchart LR
 
 工作流标识 `Anything Everywhere3`　·　菜单 `everywhere/deprecated`
 
-```mermaid
-flowchart LR
-    N["Anything Everywhere Triplet"]
-    B["anything · *<br/>anything2 · *<br/>anything3 · *"] -->|可选| N
-    N --> Z["无数据输出端口"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Anything Everywhere Triplet · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -102,15 +70,7 @@ flowchart LR
 
 工作流标识 `Anything Everywhere?`　·　菜单 `everywhere/deprecated`
 
-```mermaid
-flowchart LR
-    N["Anything Somewhere"]
-    B["anything · *<br/>title_regex · STRING<br/>input_regex · STRING<br/>group_regex · STRING"] -->|可选| N
-    N --> Z["无数据输出端口"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Anything Somewhere · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -125,15 +85,7 @@ flowchart LR
 
 工作流标识 `Seed Everywhere`　·　菜单 `everywhere/deprecated`
 
-```mermaid
-flowchart LR
-    N["Seed Everywhere"]
-    A["seed · INT"] -->|必填| N
-    N -->|输出| Z["int · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Seed Everywhere · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -146,15 +98,7 @@ flowchart LR
 
 工作流标识 `Simple String`　·　菜单 `everywhere/deprecated`
 
-```mermaid
-flowchart LR
-    N["Simple String"]
-    A["string · STRING"] -->|必填| N
-    N -->|输出| Z["stringout · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Simple String · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
