@@ -1,50 +1,72 @@
-<h1 align="center"><img width="100%" src="docs-cn/art/header.svg" alt="Use Everywhere · 让多个采样分支共享同一个种子"></h1>
+# Use Everywhere
 
-<p align="center"><a href="#catalog"><img src="docs-cn/art/catalog.svg" alt="节点索引" width="144"></a>　<a href="#install"><img src="docs-cn/art/setup.svg" alt="安装指南" width="144"></a>　<a href="https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/002-simple-string.json"><img src="docs-cn/art/example.svg" alt="示例工作流" width="144"></a></p>
+简体中文 · [English](README.en.md)
 
-让多条分支共享提示词、种子或其他输入，减少跨画布的长连线。可用 Anything Everywhere 按类型分发数据，需要精确控制接收范围时再设置匹配条件。
+## 简介
 
-## 使用示例
+让多条分支共享提示词、种子或其他输入，减少跨画布的长连线。
 
-![设置共享种子 → 添加种子广播节点 → 检查匹配的输入口 → 多路采样共用种子](docs-cn/art/workflow.svg)
+**主要功能**
+
+- 跨分支共享种子与正负提示词
+- 用正则表达式限定节点标题、输入名与分组
+- 一次广播最多三路输入
+
+<a name="catalog"></a>
+
+[查看全部 7 个节点及接线图](docs-cn/nodes.md)
+
+## 示例
+
+<details>
+<summary>让多个采样器共用同一种子</summary>
+
+让多个采样器共用一个种子，方便比较模型或参数带来的差异。连接前先检查匹配范围，避免把其他分支也纳入广播。
+
+相关节点　[Seed Everywhere](docs-cn/ports-01.md#node-6)
+
+![让多个采样器共用同一种子](docs-cn/art/workflow.svg)
+
+![Seed Everywhere 接线图](docs-cn/art/node-006.svg)
+
+</details>
+
+<details>
+<summary>文本直传</summary>
+
+把字符串 `smoke-test` 直接传给通用预览节点。
+
+示例节点　[Simple String](docs-cn/ports-01.md#node-7)
+
+![文本直传](docs-cn/art/node-007.svg)
+
+</details>
+
+## ComfyUI 工作流
+
+[文本直传 · API JSON](https://github.com/allenflux/comfyui-workflow-checks/blob/main/workflows/002-simple-string.json)
+
+预览文本应包含 `smoke-test`。
 
 <a name="install"></a>
 
-## 安装与定位
+## 安装
 
-接口参考版本 **7.8.4**　·　**7** 个节点　·　部署基线 **Linux x86_64 / Python 3.12 / ComfyUI 0.48.1**
-
-配置好对应的 Registry 后，执行以下命令。`--no-deps` 会跳过依赖安装，运行时使用镜像和包内提供的依赖。
+先安装 [ComfyUI](https://github.com/Comfy-Org/ComfyUI) 和 `comfy-cli`，将 CLI 指向提供此版本的 Registry。
 
 ```bash
 comfy node install cg-use-everywhere-offline@7.8.4 --mode local --no-deps --exit-on-fail
 ```
 
-重启 ComfyUI 后，在画布上双击并搜索 **Anything Everywhere**。导入 API 工作流时，用下表中的 `class_type` 核对节点标识。
+`--no-deps` 会跳过依赖安装，运行时使用镜像和包中已有的依赖。重启 ComfyUI 后，双击画布搜索 `Seed Everywhere`。
 
-<a name="catalog"></a>
+参考环境为 Linux x86_64、Python 3.12 和 ComfyUI 0.48.1。
 
-## 节点索引
+---
 
-点击节点名查看接线图。实线表示必填输入或输出，虚线表示可选输入。`COMBO` 表示下拉选择。端口较多时，图中每组展示前四项，完整顺序见图下方的表格。
-
-| 节点接线图 | 工作流 class_type | 必填 / 可选 | 输出类型 |
-|:---|:---|---:|:---|
-| [Anything Everywhere](docs-cn/ports-01.md#node-1) | `Anything Everywhere` | 0 / 1 | 无输出端口 |
-| [Combo Clone](docs-cn/ports-01.md#node-2) | `Combo Clone` | 1 / 0 | `*` |
-| [Anything Everywhere Prompts](docs-cn/ports-01.md#node-3) | `Prompts Everywhere` | 0 / 2 | 无输出端口 |
-| [Anything Everywhere Triplet](docs-cn/ports-01.md#node-4) | `Anything Everywhere3` | 0 / 3 | 无输出端口 |
-| [Anything Somewhere](docs-cn/ports-01.md#node-5) | `Anything Everywhere?` | 0 / 4 | 无输出端口 |
-| [Seed Everywhere](docs-cn/ports-01.md#node-6) | `Seed Everywhere` | 1 / 0 | `INT` |
-| [Simple String](docs-cn/ports-01.md#node-7) | `Simple String` | 1 / 0 | `STRING` |
-
-## 参考资料
-
-[打包说明](PACKAGING.md)　 / 　[许可协议](LICENSE)　 / 　[原版说明](#original)
+[打包说明](PACKAGING.md) · [许可协议](LICENSE)
 
 <a name="original"></a>
-
-## 原版说明
 
 <details>
 <summary>展开查看原有文档、来源与版本说明</summary>
